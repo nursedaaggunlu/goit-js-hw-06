@@ -3,7 +3,7 @@ const customer = {
   balance: 24000,
   discount: 0.1,
   orders: ["Burger", "Pizza", "Salad"],
-  // Change code below this line
+
   getBalance() {
     return this.balance;
   },
@@ -11,7 +11,7 @@ const customer = {
     return this.discount;
   },
   setDiscount(value) {
-    discount = this.value;
+    this.discount = value;
   },
   getOrders() {
     return this.orders;
